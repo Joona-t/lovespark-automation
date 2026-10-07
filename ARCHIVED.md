@@ -7,7 +7,7 @@
 manual invocation — but it was never installed into `~/.claude/settings.json`
 or wired into any repo. 1-commit scaffold with no iteration history.
 Confirmed via the LoveSpark fleet audit
-(`/Users/darkfire/meta_implementation.md`, Section 5 "Archive & Consolidation
+(`~/meta_implementation.md`, Section 5 "Archive & Consolidation
 Candidates").
 
 **Canonical successor:** None — the equivalent behavior (pre/post-build
