@@ -184,4 +184,4 @@ Hooks are configured in `~/.claude/settings.json`. They fire automatically:
 
 ## License
 
-MIT — Part of the [LoveSpark](https://github.com/Joona-t) suite.
+MITNC-1.0 — Part of the [LoveSpark](https://github.com/Joona-t) suite.
