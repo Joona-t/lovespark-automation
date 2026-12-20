@@ -41,7 +41,7 @@ LoveSpark has excellent quality tools — `ls-check`, `audit-contrast`, `/audit-
 
   ┌─────────────────────┐   ┌─────────────────────┐   ┌──────────────────┐
   │  Layer 1: CC Hooks   │   │  Layer 2: Git Hooks  │   │  Layer 3: CI/CD  │
-  │  (Claude Code)       │   │  (any editor)        │   │  (GitHub)        │
+  │  (AI)                │   │  (any editor)        │   │  (GitHub)        │
   └──────┬──────────────┘   └──────┬──────────────┘   └──────┬───────────┘
          │                         │                          │
    PostToolUse ──┐           pre-commit ──┐            push/PR ──┐
@@ -97,7 +97,7 @@ LoveSpark has excellent quality tools — `ls-check`, `audit-contrast`, `/audit-
 
 ## What's Inside
 
-### `hooks/` — Claude Code Hooks
+### `hooks/` — AI Hooks
 
 | File | Event | What it catches | Speed |
 |------|-------|----------------|-------|
@@ -138,7 +138,7 @@ LoveSpark has excellent quality tools — `ls-check`, `audit-contrast`, `/audit-
 
 ## Installation
 
-### 1. Claude Code Hooks (automatic — already configured)
+### 1. AI Hooks (automatic — already configured)
 
 Hooks are configured in `~/.claude/settings.json`. They fire automatically:
 

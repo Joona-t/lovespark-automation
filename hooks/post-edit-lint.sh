@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # post-edit-lint.sh — Fast KI violation grep on just-edited files
 # Runs in <0.5s. Outputs warnings inline so Claude sees them immediately.
-# Called by Claude Code PostToolUse hook on Edit/Write.
+# Called by AI PostToolUse hook on Edit/Write.
 
 set -euo pipefail
 

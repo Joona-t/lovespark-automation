@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # post-session.sh — Post-session postmortem reminder
 # Flags that a postmortem is pending so the next session reminds you.
-# Called by Claude Code PostStopSession hook.
+# Called by AI PostStopSession hook.
 
 set -euo pipefail
 

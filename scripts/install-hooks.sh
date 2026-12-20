@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # install-hooks.sh — Symlink git pre-commit hooks into all LoveSpark extension repos
-# One-time setup. Catches quality issues even outside Claude Code.
+# One-time setup. Catches quality issues even outside AI sessions.
 
 set -euo pipefail
 
